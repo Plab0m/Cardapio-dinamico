@@ -54,3 +54,7 @@ img {
     font-weight: bold;
     color:#79cb15
 }
+#sum{
+    display: flex;
+    justify-content: center;
+}
